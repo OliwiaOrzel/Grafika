@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Rysowanie grafów - pełne i dwudzielne</title>
+  <style>
+    body {text-align: center; font-family: Arial, sans-serif; background: #f7dbef;}
+    h1 {margin-top: 20px; color: #d42d7a;}
+    #canvasContainer {position: relative; width: 800px; height: 600px; margin: 20px auto; border: 2px solid #f2539a; background: white;}
+    canvas {position: absolute; left: 0; top: 0;}
+    #panel {margin: 20px 0; display: flex; justify-content: center; gap: 30px; flex-wrap: wrap;}
+    fieldset {border: 1px solid #f2539a; padding: 10px 15px; border-radius: 8px; background: #ffe3f3;}
+    legend {padding: 0 5px; font-weight: bold; color: #c1256d;}
+    button {margin-top: 8px; padding: 6px 12px; border-radius: 4px; border: 1px solid #f2539a; background: #ffd1eb; cursor: pointer;}
+    button:hover {background: #ffbedf;}
+    input[type="number"] {width: 60px;text-align: center;}
+  </style>
+</head>
+<body>
+
+  <h1>Rysowanie grafów - pełne i dwudzielne</h1>
+
+  <div id="canvasContainer">
+    <canvas id="draw" width="800" height="600"></canvas>
+    <canvas id="turtle" width="800" height="600"></canvas>
+  </div>
+
+  <div id="panel">
+    <fieldset>
+      <legend>Graf pełny K<sub>n</sub></legend>
+      <label>
+        n:
+        <input type="number" id="nComplete" value="5" min="1" max="40">
+      </label>
+      <br>
+      <button id="drawKnBtn">Rysuj K<sub>n</sub></button>
+    </fieldset>
+
+    <fieldset>
+      <legend>Graf dwudzielny pełny K<sub>m,n</sub></legend>
+      <label>
+        m:
+        <input type="number" id="mBip" value="3" min="1" max="20">
+      </label>
+      <label>
+        n:
+        <input type="number" id="nBip" value="4" min="1" max="20">
+      </label>
+      <br>
+      <button id="drawKmnBtn">Rysuj K<sub>m,n</sub></button>
+    </fieldset>
+
+    <fieldset>
+      <legend>Inne</legend>
+      <button id="clearBtn">Wyczyść</button>
+    </fieldset>
+  </div>
+
+  <script src="zad3.js"></script>
+</body>
+</html>

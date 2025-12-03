@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Rysowanie wielokątów foremnych</title>
+
+  <style>
+    body {text-align: center; font-family: Arial, sans-serif; background: #f7dbef;}
+    #canvasContainer {position: relative; width: 800px; height: 600px; margin: 20px auto; border: 2px solid #f2539a; background: white;}
+    canvas {position: absolute; left: 0; top: 0;}
+    #panel {margin: 20px 0;}
+  </style>
+
+</head>
+<body>
+
+  <h1>Rysowanie wielokątów foremnych</h1>
+
+  <div id="canvasContainer">
+    <canvas id="draw" width="800" height="600"></canvas>
+    <canvas id="turtle" width="800" height="600"></canvas>
+  </div>
+
+  <div id="panel">
+    <label>
+      Liczba boków (n ≥ 3):
+      <input type="number" id="sides" value="5" min="3" max="100">
+    </label>
+    <button id="drawPolygonBtn">Rysuj wielokąt</button>
+    <button id="clearBtn">Wyczyść</button>
+  </div>
+
+  <script src="zad2.js"></script>
+
+</body>
+</html>

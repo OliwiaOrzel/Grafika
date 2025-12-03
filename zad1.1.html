@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Rysowanie kształtów - interaktywne</title>
+  <style>
+    body { text-align:center; font-family:Arial,sans-serif; background:#f7dbef; }
+    #canvasContainer { position:relative; width:600px; height:400px; margin:20px auto; border:1px solid #f2539a; background:white; }
+    canvas { position:absolute; left:0; top:0; }
+    #code {width: 600px; max-width: 90vw; margin-top: 15px; font-family: Consolas, monospace;}
+    #buttons {margin: 10px 0 20px;}
+    #buttons button {margin: 0 5px; padding: 6px 12px; border-radius: 4px; border: 1px solid #f2539a; background: #ffe3f3; cursor: pointer;}
+    #buttons button:hover {background: #ffd1eb;}
+    .hint {max-width: 700px; margin: 0 auto 20px; text-align: left; font-size: 0.9em;}
+    .hint code {background: #fff3fb; padding: 2px 4px; border-radius: 3px;}
+  </style>
+
+</head>
+<body>
+  <h1>Rysowanie kształtów - interaktywne</h1>
+
+  <div id="canvasContainer">
+    <canvas id="draw" width="600" height="400"></canvas>
+    <canvas id="turtle" width="600" height="400"></canvas>
+  </div>
+
+  <textarea id="code" rows="10">
+# Przykład:
+pen down
+color red
+forward 100
+turn 90
+forward 100
+turn 90
+forward 100
+turn 90
+forward 100
+
+pen up
+turn 45
+forward 50
+pen down
+color blue
+forward 80
+turn 120
+forward 80
+turn 120
+forward 80
+  </textarea>
+
+  <div id="buttons">
+    <button id="run">Uruchom program</button>
+    <button id="clear">Wyczyść</button>
+  </div>
+
+  <div class="hint">
+    <p><strong>Dostępne komendy:</strong></p>
+    <ul>
+      <li><code>pen up</code>, <code>pen down</code></li>
+      <li><code>forward liczba</code></li>
+      <li><code>turn liczba</code></li>
+      <li><code>color ...</code> (np. <code>color red</code>, <code>color #00ff00</code>)</li>
+      <li><code>clear</code> – czyści rysunek</li>
+      <li>Linie zaczynające się od <code>#</code> są ignorowane jako komentarze.</li>
+    </ul>
+  </div>
+
+  <script src="zad1.1.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Grafika żółwia – fraktale</title>
+  <style>
+    body {text-align: center; font-family: Arial, sans-serif; background: #f7dbef;}
+    h1 {margin-top: 20px; color: #d42d7a;}
+    #canvasContainer {position: relative; width: 600px; height: 400px; margin: 20px auto; border: 1px solid #f2539a; background: white;}
+    canvas {position: absolute; left: 0; top: 0;}
+    #code {width: 600px; max-width: 90vw; margin-top: 15px; font-family: Consolas, monospace;}
+    #buttons {margin: 10px 0 20px;}
+    #buttons button {margin: 0 5px; padding: 6px 12px; border-radius: 4px; border: 1px solid #f2539a; background: #ffe3f3; cursor: pointer;}
+    #buttons button:hover {background: #ffd1eb;}
+    .hint {max-width: 700px; margin: 0 auto 20px; text-align: left; font-size: 0.9em;}
+    .hint code {background: #fff3fb; padding: 2px 4px; border-radius: 3px;}
+    label {font-size: 0.9em;}
+    input[type="number"] {padding: 2px 4px;margin-left: 4px;}
+  </style>
+</head>
+<body>
+  <h1>Rysowanie fraktali</h1>
+
+  <div id="canvasContainer">
+    <canvas id="draw" width="600" height="400"></canvas>
+    <canvas id="turtle" width="600" height="400"></canvas>
+  </div>
+
+
+  <div id="buttons">
+    <button id="clear">Wyczyść</button>
+
+    <br><br>
+
+    <label>
+      Stopień fraktala:
+      <input id="order" type="number" min="0" max="7" value="3" style="width:60px;">
+    </label>
+
+    <button id="koch">Płatek Kocha</button>
+    <button id="sierpinski">Trójkąt Sierpińskiego</button>
+
+  </div>
+
+  <script src="zad4.js"></script>
+</body>
+</html>
